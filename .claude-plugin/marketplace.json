@@ -1,0 +1,16 @@
+{
+  "name": "claude-metered-guard",
+  "owner": {
+    "name": "anvesh-pixel"
+  },
+  "metadata": {
+    "description": "On a metered connection (phone hotspot, data cap), Claude asks before download-heavy commands: npm/pip install, docker pull, git clone, winget. Silent on normal Wi-Fi and Ethernet."
+  },
+  "plugins": [
+    {
+      "name": "metered-guard",
+      "source": "./",
+      "description": "On a metered connection (phone hotspot, data cap), Claude asks before download-heavy commands: npm/pip install, docker pull, git clone, winget. Silent on normal Wi-Fi and Ethernet."
+    }
+  ]
+}

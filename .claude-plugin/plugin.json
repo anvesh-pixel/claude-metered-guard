@@ -1,0 +1,18 @@
+{
+  "name": "metered-guard",
+  "version": "0.1.0",
+  "description": "On a metered connection (phone hotspot, data cap), Claude asks before download-heavy commands: npm/pip install, docker pull, git clone, winget. Silent on normal Wi-Fi and Ethernet.",
+  "author": { "name": "anvesh-pixel" },
+  "repository": "https://github.com/anvesh-pixel/claude-metered-guard",
+  "license": "MIT",
+  "keywords": ["claude-code", "mod", "windows", "metered", "hotspot", "data"],
+  "userConfig": {
+    "mode": {
+      "type": "string",
+      "title": "When to ask",
+      "description": "auto: ask only when Windows (or NetworkManager on Linux) marks the connection as metered. always: treat every connection as metered, for a hotspot or data-capped router Windows does not flag. off: never ask.",
+      "options": ["auto", "always", "off"],
+      "default": "auto"
+    }
+  }
+}
