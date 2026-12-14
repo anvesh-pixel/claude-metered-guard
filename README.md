@@ -4,7 +4,7 @@ A [Claude Code](https://claude.com/claude-code) mod for working on a phone hotsp
 
 ![metered-guard asking before npm install](docs/screenshot.png)
 
-*Real session, with the mode set to `always`. Asked to install a project's dependencies, Claude ran `npm install`, and metered-guard asked first.*
+*Real session in the default `auto` mode, on a USB-tethered connection marked metered in Windows Settings. Asked to install a project's dependencies, Claude went to run `npm install`, and metered-guard asked first.*
 
 ## Requirements
 
@@ -66,7 +66,7 @@ The question comes from the tool call itself, after Claude Code's own permission
 
 ## Limits
 
-- Tested on Windows 11 on an unmetered connection, where it stays silent, and in `always` mode, where it asks. Not yet tested on a connection that Windows itself marks as metered.
+- Tested on Windows 11 in `auto` mode. On an unmetered connection it stays silent. On a connection marked metered in Settings, it asked in a terminal session and refused the download under `claude -p`. How the question looks in the Claude desktop app hasn't been checked yet.
 - It matches the command text, so a script that downloads things internally (`./setup.sh`) isn't caught.
 - Where nobody can answer, such as `claude -p`, a download on a metered connection is refused.
 
