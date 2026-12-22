@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Metered Guard: asks before big downloads on a phone hotspot"></p>
+
 # metered-guard
 
 A [Claude Code](https://claude.com/claude-code) mod for working on a phone hotspot or a data cap. On a metered connection, Claude asks you before running a command that can download a lot: `npm install`, `pip install`, `docker pull`, `git clone`, `winget install` and similar. On normal Wi-Fi or Ethernet it stays silent.
@@ -83,3 +85,7 @@ claude --plugin-dir .
 ## License
 
 MIT
+
+---
+
+Made by [Anveshh](https://github.com/anvesh-pixel). See my other little helpers there.
